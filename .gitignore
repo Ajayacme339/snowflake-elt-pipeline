@@ -1,0 +1,16 @@
+# Exclude tooling / skill files not part of the project
+openclaw-skills-linkedin-post-engine.md
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.pem
+*.key
